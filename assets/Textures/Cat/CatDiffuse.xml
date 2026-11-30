@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<texture>
+	<!-- The game's offscreen forward pass presents display-space colors. -->
+	<srgb enable="false" />
+	<quality low="0" />
+	<platform name="windows">
+		<compress format="BC7" />
+	</platform>
+	<platform name="android">
+		<compress format="ASTC_6X6" />
+	</platform>
+	<platform name="ios">
+		<compress format="ASTC_6X6" />
+	</platform>
+	<platform name="web">
+		<compress format="ASTC_6X6" />
+	</platform>
+</texture>

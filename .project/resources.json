@@ -1,0 +1,12 @@
+{
+  "$schema": "../schemas/resources.schema.json",
+
+  "preload_groups": ["traveller_motion"],
+
+  "groups": {
+    "traveller_motion": ["Animations/Traveller/*.ani"],
+    "default": [
+      "**"
+    ]
+  }
+}

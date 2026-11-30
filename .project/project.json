@@ -1,0 +1,85 @@
+{
+  "$schema": "../schemas/project.schema.json",
+  "project_id": "m_04fj",
+  "author": {
+    "id": "1055785039"
+  },
+  "entry": "main.lua",
+  "version": "1.0.5",
+  "taptap_publish": {
+    "title": "近视",
+    "category": "puzzle",
+    "screen_orientation": "landscape",
+    "collection_type": "sce",
+    "app_platforms": "1,2",
+    "app_id": 1048453,
+    "developer_id": 348995,
+    "miniapp_id": "tapmcbrat7whiygsjg",
+    "description": "一张折起的地图，一艘装在玻璃瓶里的木船，是这段旅程的起点。在《近视》里，你可以拨动清晰度，让帆影、树梢和门牌一点点浮现；也可以停在模糊处，换个角度看看，原本分开的形状会拼成什么。\n点按地面走近线索，转动视角观察，再动手试一试。从船上的地图走进林间，在酒馆听人说话，沿途找到通往下一处风景的路。旅程中达成的成就会在本机留下记录。",
+    "trial_note": "《近视》这款游戏是一个以模糊视野为灵感核心的游戏，在日常里如果我们看不清只会摔倒，但是在游戏里，看不清却能走更远的路。",
+    "gameplay_demo_video_id": 6171634,
+    "release_phase": "public_test"
+  },
+  "assets": {
+    "icon": "./_uploads/03c22937a1be7d76326a6c98fa56a222d64f43cba91b3b6bad684f02ae4f78fb.png",
+    "screenshots": [
+      "./_uploads/9184da7c3af8468a44e5c9a7ff2026b2ef88c4c6492d992d43acebfc9a324d12.jpg",
+      "./_uploads/e5e94aaa9f41a073576ce7b1df338a615192975acb9eeb64cfbf1ccdbad85b50.jpg",
+      "./_uploads/fe1ab3dc360bc2a16c58b288ffeb43571f957cc1922a0551b6df8bec7c4fbe64.jpg",
+      "./_uploads/0c2c156a3021a4e74e1e34cc0d9a42ec915c78b2c91d1bbbb3cafc92ad4f4754.jpg"
+    ],
+    "promotional_image": "./game_material/PROMO_2026-11-29T07-53-56_01.jpg",
+    "icon_url": "https://img-tc.tapimg.com/market/images/FjfGcCx75ymiweaVL8ObXnPeU80n.png",
+    "screenshot_urls": [
+      "https://img-tc.tapimg.com/market/images/FhxvHIFqAGPZ9Of3Dtxuroxiz63n.jpg",
+      "https://img-tc.tapimg.com/market/images/FnP-OlkSOqeAbGD2rdcbUqNSjVyS.jpg",
+      "https://img-tc.tapimg.com/market/images/FnpgV9cy4CmAX6-n22xRvrOkRj8A.jpg",
+      "https://img-tc.tapimg.com/market/images/FtjJsFuNVzwymKxFzZ28xvjoXD5i.jpg"
+    ],
+    "promotional_image_url": "https://img-tc.tapimg.com/market/images/FucVNorBtSkbl6QX_Homx57Ni8GB.jpg",
+    "cover_horizontal": "./game_material/COVER_HORIZONTAL_2026-11-29T07-55-40_01.png",
+    "cover_horizontal_url": "https://img-tc.tapimg.com/market/images/FsJvUZl5Gt2PY3mz2os2LiK2Kh7t.png",
+    "cover_vertical": "./game_material/COVER_VERTICAL_2026-11-29T07-55-40_01.png",
+    "cover_vertical_url": "https://img-tc.tapimg.com/market/images/Ft0H1CCED0GkqVdZpe8aIVOB8D2t.png"
+  },
+  "metadata": {
+    "updated_at": "2026-11-29T07:58:07.457Z",
+    "promo_dependent_hash": "b5b5c052e4bc4584097abdc7ee8a74b1"
+  },
+  "test_qrcode": {
+    "url": "https://img-tc.tapimg.com/market/images/FnZwGT6zkiN9RdNKkLVDPtIjxpET.png",
+    "generated_at": "2026-11-29T07:18:15.352Z",
+    "pending_upload": null,
+    "preview_url": "https://www.taptap.cn/qrcode/miniapp?id=tapmcbrat7whiygsjg&type=develop&version_id=635672",
+    "mode": "develop",
+    "game_version": "1.0.4",
+    "map_version": "5",
+    "version_id": "635672",
+    "miniapp_id": "tapmcbrat7whiygsjg",
+    "operation_id": "01a2262a-b20c-780d-9081-1f1702ef9871"
+  },
+  "dc_publish_sync": {
+    "synced": true,
+    "dcVersion": "V-20261110",
+    "dcStatus": "INIT",
+    "baseFields": {
+      "title": "近视",
+      "description": "一张折起的地图，一艘装在玻璃瓶里的木船，是这段旅程的起点。在《近视》里，你可以拨动清晰度，让帆影、树梢和门牌一点点浮现；也可以停在模糊处，换个角度看看，原本分开的形状会拼成什么。\n点按地面走近线索，转动视角观察，再动手试一试。从船上的地图走进林间，在酒馆听人说话，沿途找到通往下一处风景的路。旅程中达成的成就会在本机留下记录。",
+      "category": "puzzle",
+      "trial_note": "《近视》这款游戏是一个以模糊视野为灵感核心的游戏，在日常里如果我们看不清只会摔倒，但是在游戏里，看不清却能走更远的路。",
+      "icon_url": "https://img-tc.tapimg.com/market/images/FjfGcCx75ymiweaVL8ObXnPeU80n.png",
+      "banner_url": "https://img-tc.tapimg.com/market/images/FucVNorBtSkbl6QX_Homx57Ni8GB.jpg",
+      "square_promo_url": null,
+      "cover_horizontal_url": "https://img-tc.tapimg.com/market/images/FsJvUZl5Gt2PY3mz2os2LiK2Kh7t.png",
+      "cover_vertical_url": "https://img-tc.tapimg.com/market/images/Ft0H1CCED0GkqVdZpe8aIVOB8D2t.png",
+      "screenshot_urls": [
+        "https://img-tc.tapimg.com/market/images/FhxvHIFqAGPZ9Of3Dtxuroxiz63n.jpg",
+        "https://img-tc.tapimg.com/market/images/FnP-OlkSOqeAbGD2rdcbUqNSjVyS.jpg",
+        "https://img-tc.tapimg.com/market/images/FnpgV9cy4CmAX6-n22xRvrOkRj8A.jpg",
+        "https://img-tc.tapimg.com/market/images/FtjJsFuNVzwymKxFzZ28xvjoXD5i.jpg"
+      ]
+    },
+    "pending": {},
+    "baseGameplayDemoVideoId": 6171634
+  }
+}
